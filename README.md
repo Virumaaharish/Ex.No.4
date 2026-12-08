@@ -254,4 +254,3 @@ This experiment applied seven advanced prompting techniques to a Smart Irrigatio
 
 Thus, the advanced prompting techniques were implemented successfully, compared across different AI tools, and evaluated using a rubric-based method.
 
-# Result: The various types of Prompts are executed successfully with generated the report.
